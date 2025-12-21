@@ -1,0 +1,82 @@
+# 依赖项
+node_modules/
+/.pnp
+.pnp.js
+*.pnp
+
+# 生产构建
+/build
+/.next
+/out
+dist/
+
+# 测试覆盖
+/.nyc_output
+/coverage
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.sublime-workspace
+.project
+.classpath
+.settings/
+.elixir_ls/
+.erlang.mk
+rebar3.crashdump
+.cache/
+.dirlocal
+.envrc
+*.orig
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# 操作系统文件
+Thumbs.db
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDE 特定文件
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# 本地构建
+dist/
+build/
+
+# 其他
+.turbo/
+turbo.json.local
